@@ -1,0 +1,7 @@
+const userProfile = {
+    username: "Alex99",
+    emailAddress: "alex@example.com"
+};
+
+// MISTAKE: Capital "A" instead of lowercase "a" in emailAddress
+console.log(userProfile.emailaddress); 
