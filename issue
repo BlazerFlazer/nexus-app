@@ -1,0 +1,7 @@
+function saveAll(items) {
+  items.forEach(async (item) => {
+    await save(item);
+  });
+}
+
+const awsKey = "AKIAABCD••••••••••••";
